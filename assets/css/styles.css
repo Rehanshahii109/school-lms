@@ -1,0 +1,65 @@
+
+:root {
+  --brand: #5b6cff;
+  --brand-2: #7c4dff;
+}
+body {
+  background: #0f1221;
+  color: #eef1ff;
+}
+.navbar,
+.offcanvas {
+  background: linear-gradient(90deg, rgba(91,108,255,0.2), rgba(124,77,255,0.2));
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.card {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 10px 35px rgba(0,0,0,0.25);
+}
+.badge.brand {
+  background: linear-gradient(90deg, var(--brand), var(--brand-2));
+}
+.btn-brand {
+  background: linear-gradient(90deg, var(--brand), var(--brand-2));
+  color: #fff;
+  border: none;
+}
+.btn-brand:hover { opacity: .95; color: #fff; }
+a { color: #cfd3ff; }
+a:hover { color: #ffffff; }
+
+/* Layout helpers */
+.section-title {
+  font-weight: 800;
+  letter-spacing: .3px;
+}
+.table thead th {
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+.table tbody td, .table tbody th {
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+.form-control, .form-select, .form-check-input {
+  background: rgba(255,255,255,0.06);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+.form-control:focus, .form-select:focus {
+  background: rgba(255,255,255,0.08);
+  color: #fff;
+  border-color: var(--brand);
+  box-shadow: 0 0 0 .25rem rgba(91,108,255,.25);
+}
+.alert {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  color: #fff;
+}
+.empty-state {
+  opacity: .8;
+}
+footer {
+  color: #aab4ff;
+}
